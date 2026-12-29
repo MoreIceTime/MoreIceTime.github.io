@@ -163,6 +163,24 @@ blockquote {
 
 .card p:last-child { margin-bottom: 0; }
 
+.contact-form-frame {
+  display: block;
+  width: 100%;
+  height: 1040px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  margin-top: 24px;
+}
+
+.contact-fallback {
+  margin-top: 12px;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.contact-fallback a { color: var(--accent); }
+
 .site-footer {
   border-top: 1px solid var(--border);
   padding: 24px 0;
@@ -177,4 +195,5 @@ blockquote {
   .hero h1 { font-size: 27px; }
   .stats { grid-template-columns: 1fr 1fr; }
   nav a { margin-left: 12px; }
+  .contact-form-frame { height: 1120px; }
 }
